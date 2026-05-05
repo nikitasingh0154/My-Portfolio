@@ -1,86 +1,188 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikita Singh Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikita Singh Portfolio</title>
 
-        header {
-            background-color: #333;
-            color: white;
-            padding: 15px;
-            text-align: center;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
 
-        section {
-            padding: 20px;
-            margin: 10px;
-            background: white;
-            border-radius: 10px;
-        }
+body {
+    background: #0f172a;
+    color: white;
+}
 
-        h2 {
-            color: #333;
-        }
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
 
-        .projects a {
-            display: block;
-            color: blue;
-            margin: 5px 0;
-        }
+nav h2 {
+    color: #38bdf8;
+}
 
-        footer {
-            text-align: center;
-            padding: 10px;
-            background: #333;
-            color: white;
-        }
-    </style>
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+/* Section */
+section {
+    padding: 50px 10%;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #38bdf8;
+    color: black;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* Contact */
+a {
+    color: #38bdf8;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+
 </head>
 <body>
 
-<header>
-    <h1>Nikita Singh</h1>
-    <p>Web Developer | 3rd Year B.Tech CSE Student</p>
-</header>
+<nav>
+    <h2>Nikita</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-<section>
+<div class="hero">
+    <h1>Hi, I'm <span>Nikita Singh</span></h1>
+    <p>Web Developer | B.Tech CSE Student</p>
+</div>
+
+<section id="about">
     <h2>About Me</h2>
     <p>
-        Hello! My name is Nikita Singh. I am from Birgunj, Nepal. 
-        Currently, I am studying in 3rd year B.Tech CSE at KPR Institute of Engineering and Technology.
-        I am passionate about Web Development and love creating simple and useful websites.
+        I am Nikita Singh from Birgunj, Nepal. Currently pursuing 3rd year B.Tech CSE at 
+        KPR Institute of Engineering and Technology. I am passionate about Web Development 
+        and enjoy building modern and responsive websites.
     </p>
 </section>
 
-<section>
+<section id="skills">
     <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Java</li>
-        <li>Git & GitHub</li>
-        <li>VS Code</li>
-    </ul>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>Git</span>
+        <span>VS Code</span>
+    </div>
 </section>
 
-<section class="projects">
+<section id="projects">
     <h2>Projects</h2>
+    <div class="card-container">
 
-    <a href="https://github.com/nikitasingh0154/ATM-Card">ATM Card Project</a>
-    <a href="https://github.com/nikitasingh0154/Landind-Page">Landing Page</a>
-    <a href="https://github.com/nikitasingh0154/Profile-Card">Profile Card</a>
-    <a href="https://github.com/nikitasingh0154/E-Comerce-Youtube-Clone-Website">YouTube Clone Website</a>
-    <a href="https://github.com/nikitasingh0154/E-Comerce-Amazone-Clone-Website">Amazon Clone Website</a>
+        <div class="card">
+            <h3>ATM Card UI</h3>
+            <p>Simple ATM card design using HTML & CSS</p>
+            <a href="https://github.com/nikitasingh0154/ATM-Card">View Project</a>
+        </div>
 
+        <div class="card">
+            <h3>Landing Page</h3>
+            <p>Modern landing page design</p>
+            <a href="https://github.com/nikitasingh0154/Landind-Page">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Profile Card</h3>
+            <p>Clean profile card UI</p>
+            <a href="https://github.com/nikitasingh0154/Profile-Card">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>YouTube Clone</h3>
+            <p>Basic YouTube UI clone project</p>
+            <a href="https://github.com/nikitasingh0154/E-Comerce-Youtube-Clone-Website">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Amazon Clone</h3>
+            <p>E-commerce website clone</p>
+            <a href="https://github.com/nikitasingh0154/E-Comerce-Amazone-Clone-Website">View Project</a>
+        </div>
+
+    </div>
 </section>
 
 <section>
@@ -90,16 +192,12 @@
     </a>
 </section>
 
-<section>
+<section id="contact">
     <h2>Contact</h2>
     <p>Email: singhveena@gmail.com</p>
     <p>GitHub: <a href="https://github.com/nikitasingh0154">github.com/nikitasingh0154</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/nikita-singh-54941a2a3">linkedin.com/in/nikita-singh</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/nikita-singh-54941a2a3">linkedin profile</a></p>
 </section>
-
-<footer>
-    <p>© 2026 Nikita Singh</p>
-</footer>
 
 </body>
 </html>
